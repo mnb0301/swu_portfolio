@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- 웹페이지 제목 -->
+    <title>SWU Art Cook</title>
+
+    <!-- 부트스트랩 cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+
+    <!-- css스타일 파일 링크 -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 구글 웹폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Gugi&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- 네비게이션 영역 시작 -->
+    <nav id="navbarNav" class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand gugi-font" href="#home">
+                <img src="images/logo.png" alt="로고">
+                서울여대 Art Cook
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto my-2">
+                    <a class="nav-link active" aria-current="page" href="#home">홈</a>
+                    <a class="nav-link" href="#about-chef">쉐프소개</a>
+                    <a class="nav-link" href="#portfolio">포트폴리오</a>
+                    <a class="nav-link" href="#service">서비스</a>
+                    <a class="nav-link" href="#contact">연락처</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- 네비게이션 영역 끝 -->
+
+    <!-- 헤더 영역 시작 -->
+    <header id="home" class="d-flex flex-column justify-content-center align-items-center vh-100 text-white text-center">
+        <h1>SWU Art Cook</h1>
+        <h4>서울여대와 아트쿡의 만남</h4>
+        <p>아름다운 한끼로 삶의 색채를 더 아름답게 만들어보세요</p>
+        <button class="btn btn-outline-warning rounded-pill mt-5" type="button">대표 요리 보기</button>
+    </header>
+    <!-- 헤더 영역 끝 -->
+
+    <!--쉐프소개 영역 시작-->
+    <section class="container py-5" id="about-chef">
+
+        <!-- 소제목 -->
+        <div class="text-center py-5">
+            <h2 class="fw-bold">SWU Art Cook Chef</h2>
+            <p class="lead text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, reprehenderit.</p>
+        </div>
+
+        <!-- 사진과 프로필` -->
+        <div class="row justify-content-center align-items-center mb-5">
+            <div class="col-md-5">
+                <img src="images/chef.jpg" alt="쉐프 프로필 사진" 
+                     class="img-fluid">
+
+            </div>
+            <div class="col-md-7 col-lg-5 px-lg-5">
+                <h3 class="fw-bold mb-3">Chef. Emmi</h3>
+                <p class="lh-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore at sequi, reprehenderit praesentium similique cum quos aut rem quaerat perspiciatis delectus perferendis dolorem aliquam tenetur.</p>
+                <p class="lh-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore at sequi, reprehenderit praesentium similique cum quos aut rem quaerat perspiciatis delectus perferendis dolorem aliquam tenetur.</p>
+            </div>
+        </div>
+    </section>
+    <!--쉐프소개 영역 끝-->
+
+    <!--포트폴리오 영역 시작-->
+    <section class="bg-dark py-5" id="portfolio">
+        <div class="container overflow-hidden">
+
+            <!-- 소제목 영역 -->
+            <div class="text-center text-white py5">
+                <h2 class="fw-bold mb-3">SWU Art Cook 포트폴리오</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius, quae!</p>
+            </div>
+            
+            <!-- 포트폴리오 사진 영역 -->
+            <div class="row pb-5 g-4">
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio1.jpg" alt="포트폴리오1" class="img-fluid img-thumbnail">
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio2.jpg" alt="포트폴리오2" class="img-fluid img-thumbnail">
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio3.jpg" alt="포트폴리오3" class="img-fluid img-thumbnail">
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio4.jpg" alt="포트폴리오4" class="img-fluid img-thumbnail">
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio5.jpg" alt="포트폴리오5" class="img-fluid img-thumbnail">
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <img src="images/portfolio6.jpg" alt="포트폴리오6" class="img-fluid img-thumbnail">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--포트폴리오 영역 끝-->
+
+    <!-- 서비스 영역 시작 -->
+    <section id="service" class="container py-5" overflow-hidden>
+        <!-- 소제목 영역 -->
+        <div class="py-5 text-center">
+            <h2 class="text-bold mb-3">ArtCook 서비스</h2>
+            <p class="lead text-muted">Lorem ipsum dolor sit amet consectetur, adipisicing elit. ducimus?</p>
+        </div>
+
+        <!-- 서비스 영역 -->
+        <div class="row g-4">
+            <!-- 케이터링 -->
+            <div class="col-md-6">
+                <div class="card-hover shadow rounded p-4">
+                    <div class="d-flex align-items-center p-3">
+                        <img src="images/service1.jpg" alt="서비스1이미지" class="rounded-circle">
+                        <div class="ms-3">
+                            <h3 class="fw-bold">케이터링</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, expedita doloremque? Nostrum placeat expedita exercitationem deserunt esse deleniti impedit iste totam ex, voluptas ut quaerat itaque nihil, in corporis molestiae.</p>
+                </div>
+            </div>
+            <!-- 디저트아트 -->
+            <div class="col-md-6">
+                <div class="card-hover shadow rounded p-4">
+                    <div class="d-flex justify-content-end align-items-center p-3">
+                        <img src="images/service2.jpg" alt="서비스1이미지" class="rounded-circle">
+                        <div class="ms-3 text-end">
+                            <h3 class="fw-bold">디저트아트</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, expedita doloremque? Nostrum placeat expedita exercitationem deserunt esse deleniti impedit iste totam ex, voluptas ut quaerat itaque nihil, in corporis molestiae.</p>
+                </div>
+            </div>
+            <!-- 아트쿡클래스 -->
+            <div class="col-md-6">
+                <div class="card-hover shadow rounded p-4">
+                    <div class="d-flex align-items-center p-3">
+                        <img src="images/service3.jpg" alt="서비스1이미지" class="rounded-circle">
+                        <div class="ms-3">
+                            <h3 class="fw-bold">아트쿡클래스</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, expedita doloremque? Nostrum placeat expedita exercitationem deserunt esse deleniti impedit iste totam ex, voluptas ut quaerat itaque nihil, in corporis molestiae.</p>
+                </div>
+            </div>
+            <!-- 신제품개발 -->
+            <div class="col-md-6">
+                <div class="card-hover shadow rounded p-4">
+                    <div class="d-flex justify-content-end p-3">
+                        <img src="images/service4.jpg" alt="서비스1이미지" class="rounded-circle">
+                        <div class="ms-3 text-end">
+                            <h3 class="fw-bold">신제품개발</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia, expedita doloremque? Nostrum placeat expedita exercitationem deserunt esse deleniti impedit iste totam ex, voluptas ut quaerat itaque nihil, in corporis molestiae.</p>
+                </div>
+            </div>
+        </div>
+    </section>    
+    <!-- 서비스 영역 끝 -->
+     
+    <!-- 블로그 영역 시작 -->
+    <section class="container overflow-hidden py-5"  id="blog">
+        <div class="text-center py-5">
+             <h2 class="fw-bold mb-3">Art Cook 블로그</h2>
+             <p class="lead text-muted">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Distinctio, rem!</p>
+        </div>
+ 
+        <div class="row pb-5 gy-4">
+             <div class="col-sm-6 col-lg-3">
+                 <div class="card">
+                     <img src="images/blog1.jpg" class="card-img-top" alt="블로그 이미지1">
+                     <div class="card-body text-center">
+                         <h3 class="card-title fs-4">블로그1</h3>
+                         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                         <a href="#" class="btn btn-warning btn-sm">read more</a>
+                     </div>
+                 </div>
+             </div>
+             <div class="col-sm-6 col-lg-3">
+                 <div class="card">
+                     <img src="images/blog2.jpg" class="card-img-top" alt="블로그 이미지2">
+                     <div class="card-body text-center">
+                         <h3 class="card-title fs-4">블로그1</h3>
+                         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                         <a href="#" class="btn btn-warning btn-sm">read more</a>
+                     </div>
+                 </div>
+             </div>
+             <div class="col-sm-6 col-lg-3">
+                 <div class="card">
+                     <img src="images/blog3.jpg" class="card-img-top" alt="블로그 이미지3">
+                     <div class="card-body text-center">
+                         <h3 class="card-title fs-4">블로그1</h3>
+                         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                         <a href="#" class="btn btn-warning btn-sm">read more</a>
+                     </div>
+                 </div>
+             </div>
+             <div class="col-sm-6 col-lg-3">
+                 <div class="card">
+                     <img src="images/blog4.jpg" class="card-img-top" alt="블로그 이미지4">
+                     <div class="card-body text-center">
+                         <h3 class="card-title fs-4">블로그1</h3>
+                         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                         <a href="#" class="btn btn-warning btn-sm">read more</a>
+                     </div>
+                 </div>
+             </div>
+        </div>
+    </section>
+    <!-- 블로그 영역 끝 -->
+
+    <!-- 연락처 영역 시작 -->
+     <section id="contact" class="container text-center py-5 overflow-hidden">
+
+         <!-- 소제목 영역 -->
+         <div class="py-5">
+            <h2 class="text-bold mb-3">Contact</h2>
+            <p class="lead text-muted">Lorem ipsum dolor sit amet consectetur, adipisicing elit. ducimus?</p>
+        </div>
+
+        <!-- 연락처영역 -->
+         <div class="row gy-3">
+
+            <!-- 이메일 -->
+            <div class="col-md-4">
+                <div class="shadow border-bottom border-4 border-warning py-4">
+                    <i class="bi bi-envelope-heart text-warning fs-5"></i>
+                    <h3 class="fw-bold fs-5 py-2">이메일</h3>
+                    <hr>
+                    <p class="text-muted">swu@ac.kr</p>
+                </div>               
+            </div>
+
+            <!-- 연락처 -->
+            <div class="col-md-4">
+                <div class="shadow border-bottom border-4 border-success py-4">
+                    <i class="bi bi-telephone-fill text-success fs-5"></i>
+                    <h3 class="fw-bold fs-5 py-2">연락처</h3>
+                    <hr>
+                    <p class="text-muted">02-970-0000</p>
+
+                </div>
+            </div>
+
+            <!-- 주소 -->
+            <div class="col-md-4">
+                <div class="shadow border-bottom border-4 border-warning py-4">
+                    <i class="bi bi-car-front-fill text-warning fs-5"></i>
+                    <h3 class="fw-bold fs-5 py-2">주소</h3>
+                    <hr>
+                    <p class="text-muted">서울시 노원구 화랑로</p>
+                </div>               
+            </div>
+         </div>
+      
+
+     </section>    
+    <!-- 연락처 영역 끝 -->
+    <!-- 부트스트랩 cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+  </body>
+</html>

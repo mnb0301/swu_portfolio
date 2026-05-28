@@ -1,0 +1,39 @@
+body{
+    font-family: 'Noto Sans KR', sans-serif;   
+}
+
+h1,h2,h3,h4, .gugi-font {
+    font-family: 'Gugi', cursive;
+}
+
+
+/* 헤더영역 */
+header{
+    background-image: url('../images/main-bg.jpg');
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+}
+
+    
+/* sns영역 */
+#sns_link {
+    background-image:linear-gradient(to top, rgba(0,0,0,0.8),rgba(0,0,0,0.2)),url('../images/sns-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+/* 뉴스영역 */
+#news {
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgb(0,0,0,.2)), url(../images/news-bg.jpg);
+    background-size: cover;
+
+}
+
+/* 서비스영역 */
+.card-hover:hover {
+    background-color: rgba(236, 209, 32, 0.216);
+}
+
